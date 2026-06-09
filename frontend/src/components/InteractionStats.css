@@ -1,0 +1,111 @@
+.interaction-stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: #9ca3af;
+  border: none;
+  background: none;
+  padding: 0;
+  line-height: 1;
+}
+
+.stat-item.clickable {
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.stat-item.clickable:hover:not(:disabled) {
+  color: #2563eb;
+}
+
+.stat-item.clickable.active {
+  color: #2563eb;
+}
+
+.stat-item.clickable:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.stat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.stat-count {
+  font-weight: 500;
+}
+
+.stat-item.vertical {
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+  min-width: 28px;
+}
+
+.stat-item.icon-only {
+  padding: 2px;
+}
+
+.stat-item.favorited {
+  color: #f59e0b;
+}
+
+.stat-item.favorited:hover:not(:disabled) {
+  color: #d97706;
+}
+
+.stat-more-menu {
+  position: relative;
+}
+
+.stat-more-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 88px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 4px;
+  z-index: 20;
+}
+
+.stat-more-item {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  text-align: left;
+  font-size: 13px;
+  color: #374151;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.stat-more-item:hover {
+  background: #f3f4f6;
+}
+
+.stat-more-item.danger {
+  color: #ef4444;
+}
+
+.stat-more-item.danger:hover {
+  background: #fef2f2;
+}

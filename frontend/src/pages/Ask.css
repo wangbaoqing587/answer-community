@@ -1,0 +1,97 @@
+.ask-page {
+  display: flex;
+  justify-content: center;
+  padding: 20px 16px;
+}
+
+.ask-card {
+  width: 100%;
+  max-width: 680px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.ask-card h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.ask-hint {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.ask-hint strong {
+  color: #2563eb;
+}
+
+.ask-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ask-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ask-form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.ask-form input,
+.ask-form textarea {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.ask-form input:focus,
+.ask-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.ask-form textarea {
+  resize: vertical;
+}
+
+.ask-error {
+  padding: 10px 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.ask-submit {
+  align-self: center;
+  padding: 10px 28px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ask-submit:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.ask-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,96 @@
+.question-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  transition: box-shadow 0.15s;
+}
+
+.question-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.question-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.question-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.question-title:hover {
+  color: #2563eb;
+}
+
+.solved-badge {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  background: #dcfce7;
+  color: #16a34a;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.question-excerpt {
+  margin: 10px 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.featured-answer {
+  margin: 12px 0;
+  padding: 12px;
+  background: #f9fafb;
+  border-left: 3px solid #2563eb;
+  border-radius: 0 6px 6px 0;
+}
+
+.featured-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.featured-answer p {
+  margin: 6px 0 4px;
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+.featured-author {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.question-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f3f4f6;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  color: #d1d5db;
+}
+

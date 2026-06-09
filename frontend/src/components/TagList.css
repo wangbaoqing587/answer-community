@@ -1,0 +1,30 @@
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 4px;
+  font-size: 12px;
+  border: none;
+  cursor: default;
+}
+
+.tag-list button.tag {
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tag-list button.tag:hover {
+  background: #dbeafe;
+}
+
+.tag-list-md .tag {
+  font-size: 13px;
+  padding: 3px 10px;
+}
